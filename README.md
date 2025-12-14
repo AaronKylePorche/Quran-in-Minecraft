@@ -1,46 +1,33 @@
-# Quran in Minecraft - Complete Toolset
+# Quran in Minecraft - Generator
 
-Convert the complete English translation of the Quran into Minecraft written books with pixel-perfect formatting.
+**Python toolset for generating Minecraft datapacks with the complete Quran as readable written books.**
 
-## Overview
-
-This toolset generates **133 Minecraft written books** containing all **114 chapters** and **6,236 verses** of the Quran, beautifully organized into 5 color-coded shulker boxes that fit in a single chest.
-
-**Translation:** Talal Itani's "Clear Quran"
-**Minecraft Version:** 1.20+
-**Source Data:** https://github.com/semarketir/quranjson
-
-## What This Generates
-
-- 🔵 **133 written books** (some long chapters span multiple volumes)
-- 📦 **5 shulker boxes** organized by chapter range
-- 📜 **1 .mcfunction file** ready to use in your Minecraft world
-- ✅ **100% complete** - all verses validated and accounted for
-
-## 🎮 Ready to Play? Use the Pre-Built Datapack!
-
-**Don't want to run Python scripts?** We've included a **ready-to-use Minecraft datapack** in the `QuranDataPack/` folder!
-
-### Quick Installation (5 minutes)
-
-1. **Download this repository** (or just the `QuranDataPack` folder)
-2. **Locate your Minecraft saves folder:**
-   - Windows: `%appdata%\.minecraft\saves\[YourWorldName]\datapacks\`
-   - macOS: `~/Library/Application Support/minecraft/saves/[YourWorldName]/datapacks/`
-   - Linux: `~/.minecraft/saves/[YourWorldName]/datapacks/`
-3. **Copy the `QuranDataPack` folder** into the `datapacks` directory
-4. **In Minecraft**, open your world and run: `/reload`
-5. **Place the Quran chest** by running: `/function quran:placequran`
-
-A chest will appear in front of you containing all 114 Surahs as written books!
-
-**Minecraft Version Required:** Java Edition 1.20.5+
+> **🎮 Just want to play?** Download the ready-to-use datapack here:
+> **[Quran in Minecraft Datapack](https://github.com/AaronKylePorche/Quran-in-Minecraft-Datapack)** ⬅️ Click here!
 
 ---
 
-## 🛠️ Build It Yourself (Advanced)
+## Overview
 
-Want to modify the books or regenerate the datapack? Follow these steps:
+This repository contains Python tools that generate **133 Minecraft written books** containing all **114 chapters** and **6,236 verses** of the Quran, beautifully organized into 5 color-coded shulker boxes.
+
+**Translation:** Talal Itani's "Clear Quran"
+**Minecraft Version:** 1.20.5+
+**Source Data:** https://github.com/semarketir/quranjson
+
+## What This Toolset Generates
+
+- 🔵 **133 written books** (some long chapters span multiple volumes)
+- 📦 **5 shulker boxes** organized by chapter range
+- 📜 **1 .mcfunction file** ready to use in your Minecraft datapack
+- ✅ **100% complete** - all verses validated and accounted for
+
+## Who This Is For
+
+- 🛠️ **Developers** who want to customize the books
+- 🔧 **Modders** who want to use different translations
+- 📖 **Learners** interested in pixel-based text calculation for Minecraft
+- 🎨 **Creators** who want to modify formatting or organization
 
 ## Requirements
 
@@ -115,29 +102,36 @@ python generate_quran_mcfunction.py
 
 ---
 
-## Using the Datapack in Minecraft
+## Using Your Generated Files in Minecraft
 
-### Option 1: Use the Pre-Built Datapack (Recommended)
+After running the Python scripts, you'll have a `quran.mcfunction` file. Here's how to use it:
 
-Simply use the included `QuranDataPack` folder:
+### Option 1: Use the Pre-Built Datapack (Easiest)
 
-1. Copy `QuranDataPack` to your world's `datapacks` folder (see Quick Installation above)
-2. In-game, run: `/reload`
-3. Run: `/function quran:placequran`
+Don't want to build your own? Use the ready-made datapack:
+**[Download Quran in Minecraft Datapack](https://github.com/AaronKylePorche/Quran-in-Minecraft-Datapack)**
 
-### Option 2: Build Your Own Custom Datapack
+### Option 2: Create Your Own Custom Datapack
 
-If you've modified the books using the Python scripts:
+If you've modified the books using these Python scripts:
 
-1. Copy your generated `quran.mcfunction` to a custom datapack:
+1. **Create your datapack structure:**
    ```
-   YourDatapack/data/namespace/function/quran.mcfunction
+   MyQuranDatapack/
+   ├── pack.mcmeta
+   └── data/
+       └── quran/
+           └── function/
+               └── placequran.mcfunction
    ```
 
-2. In-game, run:
-   ```
-   /function namespace:quran
-   ```
+2. **Copy your generated file:**
+   - Place your `quran.mcfunction` (or `placequran.mcfunction`) into the structure above
+
+3. **Install in Minecraft:**
+   - Copy `MyQuranDatapack` to your world's `datapacks` folder
+   - In-game, run: `/reload`
+   - Run: `/function quran:placequran`
 
 ### What You Get
 
