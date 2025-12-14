@@ -17,6 +17,31 @@ This toolset generates **133 Minecraft written books** containing all **114 chap
 - 📜 **1 .mcfunction file** ready to use in your Minecraft world
 - ✅ **100% complete** - all verses validated and accounted for
 
+## 🎮 Ready to Play? Use the Pre-Built Datapack!
+
+**Don't want to run Python scripts?** We've included a **ready-to-use Minecraft datapack** in the `QuranDataPack/` folder!
+
+### Quick Installation (5 minutes)
+
+1. **Download this repository** (or just the `QuranDataPack` folder)
+2. **Locate your Minecraft saves folder:**
+   - Windows: `%appdata%\.minecraft\saves\[YourWorldName]\datapacks\`
+   - macOS: `~/Library/Application Support/minecraft/saves/[YourWorldName]/datapacks/`
+   - Linux: `~/.minecraft/saves/[YourWorldName]/datapacks/`
+3. **Copy the `QuranDataPack` folder** into the `datapacks` directory
+4. **In Minecraft**, open your world and run: `/reload`
+5. **Place the Quran chest** by running: `/function quran:placequran`
+
+A chest will appear in front of you containing all 114 Surahs as written books!
+
+**Minecraft Version Required:** Java Edition 1.20.5+
+
+---
+
+## 🛠️ Build It Yourself (Advanced)
+
+Want to modify the books or regenerate the datapack? Follow these steps:
+
 ## Requirements
 
 - **Python 3.6+**
@@ -90,9 +115,21 @@ python generate_quran_mcfunction.py
 
 ---
 
-## Using in Minecraft
+## Using the Datapack in Minecraft
 
-1. Copy `quran.mcfunction` to your data pack:
+### Option 1: Use the Pre-Built Datapack (Recommended)
+
+Simply use the included `QuranDataPack` folder:
+
+1. Copy `QuranDataPack` to your world's `datapacks` folder (see Quick Installation above)
+2. In-game, run: `/reload`
+3. Run: `/function quran:placequran`
+
+### Option 2: Build Your Own Custom Datapack
+
+If you've modified the books using the Python scripts:
+
+1. Copy your generated `quran.mcfunction` to a custom datapack:
    ```
    YourDatapack/data/namespace/function/quran.mcfunction
    ```
@@ -102,12 +139,14 @@ python generate_quran_mcfunction.py
    /function namespace:quran
    ```
 
-3. A chest appears in front of you containing 5 color-coded shulker boxes:
-   - **Black Shulker:** Chapters 1-12
-   - **Red Shulker:** Chapters 13-35
-   - **White Shulker:** Chapters 36-62
-   - **Gray Shulker:** Chapters 63-89
-   - **Brown Shulker:** Chapters 90-114
+### What You Get
+
+A chest appears in front of you containing 5 color-coded shulker boxes:
+- **Black Shulker:** Chapters 1-12
+- **Red Shulker:** Chapters 13-35
+- **White Shulker:** Chapters 36-62
+- **Gray Shulker:** Chapters 63-89
+- **Brown Shulker:** Chapters 90-114
 
 ## How It Works
 
